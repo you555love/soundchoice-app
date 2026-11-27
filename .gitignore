@@ -7,7 +7,6 @@ node_modules
 node_modules/
 dist/
 .env.*.local
-axios.js
 # Quasar core related directories
 .quasar
 /dist
