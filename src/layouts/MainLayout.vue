@@ -46,6 +46,16 @@
         <q-space />
 
         <q-btn
+          v-if="authStore.isAuthenticated"
+          flat
+          rounded
+          no-caps
+          color="purple"
+          icon="person"
+          to="/profile"
+          class="q-mr-xs"
+        />
+        <q-btn
           v-if="!authStore.isAuthenticated"
           unelevated
           rounded
