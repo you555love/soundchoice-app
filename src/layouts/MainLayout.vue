@@ -40,6 +40,9 @@
               <q-item clickable to="/about">
                 <q-item-section>ABOUT US</q-item-section>
               </q-item>
+              <q-item v-if="!authStore.isAuthenticated" clickable to="/login">
+                <q-item-section>LOGIN</q-item-section>
+              </q-item>
             </q-list>
           </q-menu>
         </q-btn>
